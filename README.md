@@ -2,9 +2,9 @@
 
 Play in the browser: https://hussainalaradi5.github.io/cindrok-play/
 
-This is an early prototype with placeholder art. The title screen has a prototype menu that opens every test area: Station 9, the leap into the greybox district, the enemy district, the combat room, and the progression room.
+This is an early prototype; the heroes, icons, music, and sounds are real, the districts are still placeholder art. The title screen has a prototype menu that opens every test area: Station 9, the leap into the greybox district, the enemy district, the combat room, and the progression room.
 
-New in the 2026-12-22 build: title, pause, and settings menus with button remapping; checkpoints, retry, move gates, shards, and food in the greybox district; day and night, rain, and ash storms.
+New in this build: Cindrok's three forms and Ravi, the carved-stone icons, original music, and sound effects. The first time a test area opens, the browser prepares its graphics and can stand still for 10 to 20 seconds; after that the fight runs smoothly.
 
 Play on a desktop browser with a keyboard and mouse or a gamepad. Touch controls for phones come later.
 

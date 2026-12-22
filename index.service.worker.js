@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797937440|25276667';
+const CACHE_VERSION = '1797970763|26546531';
 /** @type {string} */
 const CACHE_PREFIX = 'Cindrok-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
